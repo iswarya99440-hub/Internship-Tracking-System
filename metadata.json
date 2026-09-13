@@ -1,0 +1,6 @@
+{
+  "name": "Internship Tracking System",
+  "description": "Online Internship Tracking System for managing internship applications, progress, attendance, reports and evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
